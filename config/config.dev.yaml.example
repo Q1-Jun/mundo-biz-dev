@@ -1,0 +1,45 @@
+service:
+  name: timerme
+AppName: TimerMe3
+Mode: dev
+Version: "v1"
+Host: "0.0.0.0"
+Port: "12349"
+Databases:
+  - Key: "MainMysql"
+    Type: "mysql"
+    Ip: "dbconn.sealosbja.site"
+    Port: "34266"
+    User: "root"
+    Password: "zqx5z662"
+    Database: mundo
+Caches:
+  - Key: "MainRedis"
+    Ip: "dbconn.sealosbja.site"
+    Port: "35523"
+    Type: "redis"
+    Password: "q9kvvwr9"
+    Db: 0
+minio:
+  endpoint: objectstorageapi.bja.sealos.run
+  accessKeyID: gmpplimb
+  secretAccessKey: 4z2wt5ztf8tsjqj7
+  useSSL: true
+
+gateway:
+  url: "http://localhost:12388"
+  myaddr: http://localhost:12349
+elasticsearch:
+  addresses: "http://localhost:9200"
+
+jwt:
+  jwtsecret: "Ma/ZA4ElPIv7co4yctYQAiKlF7sVIRz6VLqwPd90+x1qGPsC+BXzND9oh5xuLV03m9oDJHYkWp4JMZ1Fc9aS5Q=="
+
+redis:
+  addr: localhost:6379
+  password: ""
+  db: 0
+feishu:
+ appId:
+ appSecret:
+ auditChat: 

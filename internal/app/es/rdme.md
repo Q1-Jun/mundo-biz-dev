@@ -1,0 +1,1 @@
+https://www.elastic.co/guide/en/elasticsearch/client/go-api/current/getting-started-go.html

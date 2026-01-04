@@ -1,0 +1,49 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mundo-timerme
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mundo-timerme
+  template:
+    metadata:
+      labels:
+        app: mundo-timerme
+    spec:
+      containers:
+        - name: mundo-timerme
+          image: k3s.altar-echo.top/mundo/timerme:latest  # 会被 sed 替换为实际镜像
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 12349
+          volumeMounts:
+            - name: config-volume
+              mountPath: /config/config.prod.yaml
+              subPath: config.prod.yaml
+          args: ["/main","--mode=prod"]
+      imagePullSecrets:
+        - name: my-registry-key
+      nodeSelector:
+        #        app: hk
+        app: master
+      volumes:
+        - name: config-volume
+          configMap:
+            name: mundo-timerme-config
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mundo-timerme-service
+spec:
+  selector:
+    app: mundo-timerme
+  ports:
+    - protocol: TCP
+      name: http-port
+      port: 12349
+      targetPort: 12349
+#      nodePort:  12352
+  type: ClusterIP

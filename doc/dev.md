@@ -1,0 +1,25 @@
+## 5.30问题（客服聊天群组）
+
+群组列表全都可以看（done）
+
+没有检查用户是不是该群组他就可以发送消息(houtai）（done
+
+history返回自段需要序列化(done)
+
+
+
+优化数据库查询操作（耗时）
+
+进行持久化聊天记录（目前只有redis七日）
+
+
+
+119:
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoyLCJ1c2VybmFtZSI6IjExOTUzOTY2MjZAcXEuY29tIiwicm9sZSI6InVzZXIiLCJpc3MiOiJUaW1lck1lMyIsImV4cCI6MTc0OTE5NDU5NiwiaWF0IjoxNzQ4NTg5Nzk2fQ.68SFy0mVcbrqGLfEvDYQD7K-xyxY6bjJd5K4nDpoaJk
+
+
+
+215:
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxLCJ1c2VybmFtZSI6IjIyMTUwMjE2QGhkdS5lZHUuY24iLCJyb2xlIjoiYWRtaW4iLCJpc3MiOiJUaW1lck1lMyIsImV4cCI6MTc0OTE3NzgwNiwiaWF0IjoxNzQ4NTczMDA2fQ.DGroDYCECoIdHP_oc_znp4naKL57I0sjvlqy-jFGbfA
